@@ -1,0 +1,15 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Izinkan siapa saja membaca dokumen di koleksi 'posts'
+    match /posts/{postId} {
+      allow read: if true;
+      allow write: if false; // Tetap larang penulisan
+    }
+
+    // Secara default, larang akses ke semua koleksi lain
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

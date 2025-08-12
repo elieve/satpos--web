@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - SATPOS</title>
+    <meta name="description" content="Hubungi tim SATPOS untuk pertanyaan, dukungan, atau konsultasi bisnis Anda.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="/" class="flex-shrink-0 flex items-center">
+                        <div class="h-10 w-10 bg-blue-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-cash-register text-white text-lg"></i>
+                        </div>
+                        <span class="ml-3 text-2xl font-bold text-gray-900">SATPOS</span>
+                    </a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="/" class="text-gray-700 hover:text-blue-600 transition duration-300">Beranda</a>
+                    <a href="/produk" class="text-gray-700 hover:text-blue-600 transition duration-300">Produk</a>
+                    <a href="/fitur" class="text-gray-700 hover:text-blue-600 transition duration-300">Fitur</a>
+                    <a href="/harga" class="text-gray-700 hover:text-blue-600 transition duration-300">Harga</a>
+                    <a href="/support" class="text-gray-700 hover:text-blue-600 transition duration-300">Support</a>
+                    <a href="/kontak" class="text-blue-600 font-semibold">Kontak</a>
+                    <a href="/download" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition duration-300">
+                        <i class="fas fa-download mr-2"></i>Download
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-blue-600">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="/" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Beranda</a>
+                <a href="/produk" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Produk</a>
+                <a href="/fitur" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Fitur</a>
+                <a href="/harga" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Harga</a>
+                <a href="/support" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Support</a>
+                <a href="/kontak" class="block px-3 py-2 text-blue-600 font-semibold">Kontak</a>
+                <a href="/download" class="block px-3 py-2 bg-blue-600 text-white rounded-lg mx-3 text-center">
+                    <i class="fas fa-download mr-2"></i>Download
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-12 bg-gradient-to-br from-blue-50 to-indigo-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div data-aos="fade-up">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                    Hubungi <span class="text-blue-600">Tim SATPOS</span>
+                </h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Ada pertanyaan tentang SATPOS? Tim support kami siap membantu Anda 24/7
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Information -->
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-8">Informasi Kontak</h2>
+                    
+                    <div class="space-y-8">
+                        <!-- Email -->
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-gray-900 mb-2">Email</h3>
+                                <p class="text-gray-600 mb-2">bayustiadi@ymail.com</p>
+                                <p class="text-sm text-gray-500">Respon dalam 24 jam</p>
+                            </div>
+                        </div>
+                        
+                        <!-- WhatsApp -->
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fab fa-whatsapp text-green-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-gray-900 mb-2">WhatsApp</h3>
+                                <a href="https://wa.me/6288991568151" target="_blank" class="text-green-600 hover:text-green-700 transition duration-300 font-medium">
+                                    +62 889-9156-8151
+                                </a>
+                                <p class="text-sm text-gray-500 mt-1">Chat langsung dengan tim support</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Facebook -->
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fab fa-facebook text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-gray-900 mb-2">Facebook</h3>
+                                <a href="https://www.facebook.com/bayu.satrio.897971" target="_blank" class="text-blue-600 hover:text-blue-700 transition duration-300 font-medium">
+                                    Bayu Satrio
+                                </a>
+                                <p class="text-sm text-gray-500 mt-1">Follow untuk update terbaru</p>
+                            </div>
+                        </div>
+
+                        <!-- Support Hours -->
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-clock text-purple-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-gray-900 mb-2">Jam Support</h3>
+                                <p class="text-gray-600">Senin - Jumat: 08:00 - 17:00 WIB</p>
+                                <p class="text-gray-600">Sabtu: 08:00 - 12:00 WIB</p>
+                                <p class="text-sm text-gray-500 mt-1">WhatsApp tersedia 24/7</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="mt-12">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-6">Link Cepat</h3>
+                        <div class="grid grid-cols-2 gap-4">
+                            <a href="/donasi" class="bg-gradient-to-r from-pink-500 to-red-500 text-white p-4 rounded-lg text-center hover:shadow-lg transition duration-300">
+                                <i class="fas fa-heart text-2xl mb-2"></i>
+                                <p class="font-semibold">Donasi</p>
+                            </a>
+                            <a href="/download" class="bg-gradient-to-r from-blue-500 to-purple-500 text-white p-4 rounded-lg text-center hover:shadow-lg transition duration-300">
+                                <i class="fas fa-download text-2xl mb-2"></i>
+                                <p class="font-semibold">Download</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div data-aos="fade-left">
+                    <div class="bg-white rounded-2xl shadow-xl p-8">
+                        <h2 class="text-3xl font-bold text-gray-900 mb-6">Kirim Pesan</h2>
+                        <form id="contact-form">
+                            <div class="space-y-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Nama Lengkap</label>
+                                    <input type="text" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Masukkan nama lengkap Anda">
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                                    <input type="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="nama@email.com">
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Nomor WhatsApp</label>
+                                    <input type="tel" name="whatsapp" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="08xxxxxxxxxx atau 628xxxxxxxxxx">
+                                    <p class="text-xs text-gray-500 mt-1">Format: 08xxxxxxxxxx atau 628xxxxxxxxxx</p>
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Subjek</label>
+                                    <select name="subject" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                        <option value="">Pilih subjek pesan</option>
+                                        <option value="Pertanyaan Umum">Pertanyaan Umum</option>
+                                        <option value="Technical Support">Technical Support</option>
+                                        <option value="Bug Report">Bug Report</option>
+                                        <option value="Feature Request">Feature Request</option>
+                                        <option value="Kerjasama Bisnis">Kerjasama Bisnis</option>
+                                        <option value="Lainnya">Lainnya</option>
+                                    </select>
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Pesan</label>
+                                    <textarea name="message" rows="5" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Tulis pesan Anda di sini..."></textarea>
+                                </div>
+                                
+                                <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition duration-300 font-semibold">
+                                    <i class="fas fa-paper-plane mr-2"></i>Kirim Pesan
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Pertanyaan yang Sering Diajukan
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Temukan jawaban untuk pertanyaan umum tentang SATPOS
+                </p>
+            </div>
+
+            <div class="space-y-6" data-aos="fade-up" data-aos-delay="200">
+                <!-- FAQ Item 1 -->
+                <div class="bg-gray-50 rounded-lg p-6">
+                    <button class="flex justify-between items-center w-full text-left" onclick="toggleFAQ(1)">
+                        <h3 class="text-lg font-semibold text-gray-900">Apakah SATPOS gratis?</h3>
+                        <i class="fas fa-chevron-down text-gray-500 transform transition-transform duration-200" id="faq-icon-1"></i>
+                    </button>
+                    <div class="mt-4 text-gray-600 hidden" id="faq-content-1">
+                        <p>Ya, SATPOS tersedia gratis dengan fitur lengkap untuk kebutuhan dasar bisnis Anda. Kami juga menyediakan paket Pro dan Enterprise untuk fitur yang lebih advanced.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="bg-gray-50 rounded-lg p-6">
+                    <button class="flex justify-between items-center w-full text-left" onclick="toggleFAQ(2)">
+                        <h3 class="text-lg font-semibold text-gray-900">Bagaimana cara install SATPOS?</h3>
+                        <i class="fas fa-chevron-down text-gray-500 transform transition-transform duration-200" id="faq-icon-2"></i>
+                    </button>
+                    <div class="mt-4 text-gray-600 hidden" id="faq-content-2">
+                        <p>Download file installer dari halaman download, jalankan sebagai administrator, dan ikuti petunjuk instalasi. SATPOS kompatibel dengan Windows 10/11.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="bg-gray-50 rounded-lg p-6">
+                    <button class="flex justify-between items-center w-full text-left" onclick="toggleFAQ(3)">
+                        <h3 class="text-lg font-semibold text-gray-900">Apakah data saya aman?</h3>
+                        <i class="fas fa-chevron-down text-gray-500 transform transition-transform duration-200" id="faq-icon-3"></i>
+                    </button>
+                    <div class="mt-4 text-gray-600 hidden" id="faq-content-3">
+                        <p>Sangat aman. Data Anda disimpan secara lokal di komputer Anda. Kami juga menyediakan fitur backup untuk memastikan data tidak hilang.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="bg-gray-50 rounded-lg p-6">
+                    <button class="flex justify-between items-center w-full text-left" onclick="toggleFAQ(4)">
+                        <h3 class="text-lg font-semibold text-gray-900">Bagaimana cara mendapatkan support?</h3>
+                        <i class="fas fa-chevron-down text-gray-500 transform transition-transform duration-200" id="faq-icon-4"></i>
+                    </button>
+                    <div class="mt-4 text-gray-600 hidden" id="faq-content-4">
+                        <p>Anda bisa menghubungi kami melalui WhatsApp, email, atau form kontak di website ini. Tim support kami siap membantu Anda.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+
+        // FAQ Toggle Function
+        function toggleFAQ(id) {
+            const content = document.getElementById(`faq-content-${id}`);
+            const icon = document.getElementById(`faq-icon-${id}`);
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            } else {
+                content.classList.add('hidden');
+                icon.classList.remove('rotate-180');
+            }
+        }
+    </script>
+</body>
+</html>

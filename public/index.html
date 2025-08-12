@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SATPOS - Solusi Point of Sale Terdepan Indonesia</title>
+    <meta name="description" content="SATPOS adalah aplikasi Point of Sale gratis terlengkap untuk bisnis Indonesia. Download sekarang dan kelola bisnis Anda dengan lebih efisien.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="/" class="flex-shrink-0 flex items-center">
+                        <div class="h-10 w-10 bg-blue-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-cash-register text-white text-lg"></i>
+                        </div>
+                        <span class="ml-3 text-2xl font-bold text-gray-900">SATPOS</span>
+                    </a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="/" class="text-blue-600 font-semibold">Beranda</a>
+                    <a href="/produk" class="text-gray-700 hover:text-blue-600 transition duration-300">Produk</a>
+                    <a href="/fitur" class="text-gray-700 hover:text-blue-600 transition duration-300">Fitur</a>
+                    <a href="/harga" class="text-gray-700 hover:text-blue-600 transition duration-300">Harga</a>
+                    <a href="/support" class="text-gray-700 hover:text-blue-600 transition duration-300">Support</a>
+                    <a href="/kontak" class="text-gray-700 hover:text-blue-600 transition duration-300">Kontak</a>
+                    <a href="/download" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition duration-300">Download</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-blue-600">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="/" class="block px-3 py-2 text-blue-600 font-semibold">Beranda</a>
+                <a href="/produk" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Produk</a>
+                <a href="/fitur" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Fitur</a>
+                <a href="/harga" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Harga</a>
+                <a href="/support" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Support</a>
+                <a href="/kontak" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Kontak</a>
+                <a href="/download" class="block px-3 py-2 text-blue-600 font-semibold">Download</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-20 bg-gradient-to-br from-blue-50 to-indigo-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div data-aos="fade-up">
+                    <div class="flex justify-center mb-8">
+                        <div class="w-20 h-20 bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl flex items-center justify-center shadow-lg">
+                            <i class="fas fa-cash-register text-white text-3xl"></i>
+                        </div>
+                    </div>
+                    <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
+                        Solusi <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">Point of Sale</span> Terdepan
+                    </h1>
+                    <p class="text-xl md:text-2xl text-gray-600 mb-8 max-w-4xl mx-auto">
+                        SATPOS adalah aplikasi kasir gratis terlengkap untuk bisnis Indonesia. Kelola penjualan, stok, dan laporan dengan mudah.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+                        <a href="/download" class="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white px-8 py-4 rounded-xl text-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg">
+                            <i class="fas fa-download mr-2"></i>Download Gratis
+                        </a>
+                        <a href="/produk" class="bg-white text-blue-600 border-2 border-blue-600 hover:bg-blue-600 hover:text-white px-8 py-4 rounded-xl text-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg">
+                            <i class="fas fa-play mr-2"></i>Lihat Demo
+                        </a>
+                    </div>
+                    <div class="flex items-center justify-center space-x-6 text-sm text-gray-500">
+                        <div class="flex items-center">
+                            <i class="fas fa-shield-alt text-green-500 mr-2"></i>
+                            <span>100% Gratis</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-heart text-red-500 mr-2"></i>
+                            <span>No Ads</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-users text-blue-500 mr-2"></i>
+                            <span>10,000+ Pengguna</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Overview -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Mengapa Memilih SATPOS?
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Aplikasi Point of Sale yang dirancang khusus untuk kebutuhan bisnis Indonesia
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Easy to Use -->
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-mouse-pointer text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Mudah Digunakan</h3>
+                    <p class="text-gray-600">
+                        Interface yang intuitif dan user-friendly, cocok untuk semua kalangan tanpa perlu training khusus.
+                    </p>
+                </div>
+
+                <!-- Complete Features -->
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-cogs text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Fitur Lengkap</h3>
+                    <p class="text-gray-600">
+                        Kasir, manajemen stok, laporan penjualan, backup data, dan masih banyak fitur lainnya.
+                    </p>
+                </div>
+
+                <!-- Free Forever -->
+                <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-gift text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Gratis Selamanya</h3>
+                    <p class="text-gray-600">
+                        Tidak ada biaya berlangganan, tidak ada iklan, dan tidak ada batasan fitur. Gratis untuk selamanya.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Produk SATPOS
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Dua aplikasi yang saling terintegrasi untuk kebutuhan bisnis Anda
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- SATPOS Desktop -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden" data-aos="fade-right">
+                    <div class="bg-gradient-to-br from-blue-600 to-blue-700 p-8 text-white">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center mr-4">
+                                <i class="fas fa-desktop text-3xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold">SATPOS Desktop</h3>
+                                <p class="text-blue-100">Aplikasi kasir untuk Windows</p>
+                            </div>
+                        </div>
+                        <p class="text-blue-100 mb-6">
+                            Aplikasi Point of Sale lengkap dengan interface kasir modern, manajemen stok real-time, dan sistem laporan yang komprehensif.
+                        </p>
+                        <div class="flex items-center space-x-4 text-sm">
+                            <span class="bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full">Windows 10/11</span>
+                            <span class="bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full">v3.5.1</span>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                <span>Interface kasir yang user-friendly</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                <span>Manajemen produk dan stok</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                <span>Laporan penjualan lengkap</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                <span>Support printer thermal</span>
+                            </li>
+                        </ul>
+                        <a href="/produk" class="block text-center bg-blue-600 text-white py-3 px-6 rounded-lg hover:bg-blue-700 transition duration-300 font-semibold">
+                            Pelajari Lebih Lanjut
+                        </a>
+                    </div>
+                </div>
+
+                <!-- SATPOS Monitor -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden" data-aos="fade-left">
+                    <div class="bg-gradient-to-br from-green-600 to-green-700 p-8 text-white">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center mr-4">
+                                <i class="fas fa-mobile-alt text-3xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold">SATPOS Monitor</h3>
+                                <p class="text-green-100">Aplikasi monitoring untuk Android</p>
+                            </div>
+                        </div>
+                        <p class="text-green-100 mb-6">
+                            Aplikasi companion untuk memantau bisnis Anda dari mana saja dengan notifikasi real-time dan dashboard analytics.
+                        </p>
+                        <div class="flex items-center space-x-4 text-sm">
+                            <span class="bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full">Android 7.0+</span>
+                            <span class="bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full">v3.5.1</span>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                <span>Monitor penjualan real-time</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                <span>Push notifications</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                <span>Dashboard analytics</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                <span>Remote access</span>
+                            </li>
+                        </ul>
+                        <a href="/produk" class="block text-center bg-green-600 text-white py-3 px-6 rounded-lg hover:bg-green-700 transition duration-300 font-semibold">
+                            Pelajari Lebih Lanjut
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Navigation -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Jelajahi SATPOS
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Temukan semua yang Anda butuhkan untuk bisnis Anda
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Fitur -->
+                <a href="/fitur" class="group bg-gradient-to-br from-green-50 to-emerald-100 rounded-2xl p-8 hover:shadow-xl transition-all duration-300 transform hover:scale-105" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 bg-green-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-star text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Fitur Lengkap</h3>
+                    <p class="text-gray-600 mb-4">Jelajahi semua fitur canggih yang tersedia di SATPOS untuk mengoptimalkan bisnis Anda.</p>
+                    <div class="flex items-center text-green-600 font-semibold">
+                        <span>Lihat Fitur</span>
+                        <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                    </div>
+                </a>
+
+                <!-- Harga -->
+                <a href="/harga" class="group bg-gradient-to-br from-purple-50 to-pink-100 rounded-2xl p-8 hover:shadow-xl transition-all duration-300 transform hover:scale-105" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 bg-purple-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-tags text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Paket & Harga</h3>
+                    <p class="text-gray-600 mb-4">Temukan paket yang sesuai dengan kebutuhan dan budget bisnis Anda.</p>
+                    <div class="flex items-center text-purple-600 font-semibold">
+                        <span>Lihat Harga</span>
+                        <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                    </div>
+                </a>
+
+                <!-- Support -->
+                <a href="/support" class="group bg-gradient-to-br from-orange-50 to-red-100 rounded-2xl p-8 hover:shadow-xl transition-all duration-300 transform hover:scale-105" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-12 h-12 bg-orange-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-headset text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Support & Bantuan</h3>
+                    <p class="text-gray-600 mb-4">Dapatkan bantuan dan dokumentasi lengkap untuk menggunakan SATPOS.</p>
+                    <div class="flex items-center text-orange-600 font-semibold">
+                        <span>Dapatkan Bantuan</span>
+                        <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-blue-600 to-purple-600 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                    Siap Memulai dengan SATPOS?
+                </h2>
+                <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+                    Download sekarang dan rasakan kemudahan mengelola bisnis dengan aplikasi Point of Sale terbaik di Indonesia.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-6 justify-center mb-8">
+                    <a href="/download" class="bg-white text-blue-600 px-8 py-4 rounded-xl text-lg font-semibold hover:bg-gray-100 transition duration-300 shadow-lg">
+                        <i class="fas fa-download mr-2"></i>Download Gratis
+                    </a>
+                    <a href="/kontak" class="bg-blue-500 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-blue-400 transition duration-300 shadow-lg">
+                        <i class="fas fa-envelope mr-2"></i>Hubungi Kami
+                    </a>
+                </div>
+
+                <div class="flex items-center justify-center space-x-8 text-sm text-blue-200">
+                    <div class="flex items-center">
+                        <i class="fas fa-shield-alt mr-2"></i>
+                        <span>100% Aman</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-heart mr-2"></i>
+                        <span>Gratis Selamanya</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-users mr-2"></i>
+                        <span>Support 24/7</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Brand -->
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <div class="h-10 w-10 bg-blue-600 rounded-lg flex items-center justify-center mr-3">
+                            <i class="fas fa-cash-register text-white text-lg"></i>
+                        </div>
+                        <span class="text-2xl font-bold">SATPOS</span>
+                    </div>
+                    <p class="text-gray-400 mb-4 max-w-md">
+                        Solusi Point of Sale terdepan untuk bisnis Indonesia. Gratis, lengkap, dan mudah digunakan.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="https://www.facebook.com/bayu.satrio.897971" target="_blank" class="text-gray-400 hover:text-blue-500 transition duration-300">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="https://wa.me/6288991568151" target="_blank" class="text-gray-400 hover:text-green-500 transition duration-300">
+                            <i class="fab fa-whatsapp text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="/produk" class="text-gray-400 hover:text-white transition duration-300">Produk</a></li>
+                        <li><a href="/fitur" class="text-gray-400 hover:text-white transition duration-300">Fitur</a></li>
+                        <li><a href="/download" class="text-gray-400 hover:text-white transition duration-300">Download</a></li>
+                        <li><a href="/support" class="text-gray-400 hover:text-white transition duration-300">Support</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="/kontak" class="text-gray-400 hover:text-white transition duration-300">Kontak</a></li>
+                        <li><a href="/donasi" class="text-gray-400 hover:text-white transition duration-300">Donasi</a></li>
+                        <li><a href="https://wa.me/6288991568151" target="_blank" class="text-gray-400 hover:text-white transition duration-300">WhatsApp</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2024 SATPOS. Made with ❤️ for Indonesian businesses. Version 3.5.1
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+</body>
+</html>

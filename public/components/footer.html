@@ -1,0 +1,108 @@
+<!-- Footer untuk semua halaman SATPOS -->
+<!-- Footer -->
+<footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <!-- Brand -->
+            <div class="col-span-1 md:col-span-2">
+                <div class="flex items-center mb-4">
+                    <div class="h-10 w-10 bg-blue-600 rounded-lg flex items-center justify-center mr-3">
+                        <i class="fas fa-cash-register text-white text-lg"></i>
+                    </div>
+                    <span class="text-2xl font-bold">SATPOS</span>
+                </div>
+                <p class="text-gray-400 mb-4 max-w-md">
+                    Solusi Point of Sale terdepan untuk bisnis Indonesia. Gratis, lengkap, dan mudah digunakan.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="https://www.facebook.com/bayu.satrio.897971" target="_blank" class="text-gray-400 hover:text-blue-500 transition duration-300">
+                        <i class="fab fa-facebook text-xl"></i>
+                    </a>
+                    <a href="https://wa.me/6288991568151" target="_blank" class="text-gray-400 hover:text-green-500 transition duration-300">
+                        <i class="fab fa-whatsapp text-xl"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                <ul class="space-y-2">
+                    <li><a href="/produk" class="text-gray-400 hover:text-white transition duration-300">Produk</a></li>
+                    <li><a href="/fitur" class="text-gray-400 hover:text-white transition duration-300">Fitur</a></li>
+                    <li><a href="/harga" class="text-gray-400 hover:text-white transition duration-300">Harga</a></li>
+                    <li><a href="/download" class="text-gray-400 hover:text-white transition duration-300">Download</a></li>
+                    <li><a href="/support" class="text-gray-400 hover:text-white transition duration-300">Support</a></li>
+                </ul>
+            </div>
+
+            <!-- Support -->
+            <div>
+                <h3 class="text-lg font-semibold mb-4">Support</h3>
+                <ul class="space-y-2">
+                    <li><a href="/kontak" class="text-gray-400 hover:text-white transition duration-300">Kontak</a></li>
+                    <li><a href="/donasi" class="text-gray-400 hover:text-white transition duration-300">Donasi</a></li>
+                    <li><a href="https://wa.me/6288991568151" target="_blank" class="text-gray-400 hover:text-white transition duration-300">WhatsApp</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+            <p class="text-gray-400">
+                © 2024 SATPOS. Made with ❤️ for Indonesian businesses. Version 3.5.1
+            </p>
+        </div>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script src="/js/main.js"></script>
+<script>
+    // Initialize AOS
+    AOS.init({
+        duration: 1000,
+        once: true
+    });
+
+    // Set active navigation
+    document.addEventListener('DOMContentLoaded', function() {
+        const currentPath = window.location.pathname;
+        
+        // Function to set active class for nav links
+        function setActiveNav(path, id) {
+            if (currentPath === path || (path !== '/' && currentPath.startsWith(path))) {
+                document.getElementById(id).classList.remove('text-gray-700');
+                document.getElementById(id).classList.add('text-blue-600', 'font-semibold');
+                
+                // Mobile nav
+                const mobileId = 'mobile-' + id;
+                if (document.getElementById(mobileId)) {
+                    document.getElementById(mobileId).classList.remove('text-gray-700');
+                    document.getElementById(mobileId).classList.add('text-blue-600', 'font-semibold');
+                }
+            }
+        }
+        
+        // Check paths
+        setActiveNav('/', 'nav-home');
+        setActiveNav('/produk', 'nav-produk');
+        setActiveNav('/fitur', 'nav-fitur');
+        setActiveNav('/harga', 'nav-harga');
+        setActiveNav('/support', 'nav-support');
+        setActiveNav('/kontak', 'nav-kontak');
+        setActiveNav('/donasi', 'nav-donasi');
+        setActiveNav('/download', 'nav-download');
+    });
+
+    // Mobile menu toggle
+    document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileMenu.classList.contains('hidden')) {
+            mobileMenu.classList.remove('hidden');
+        } else {
+            mobileMenu.classList.add('hidden');
+        }
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Kontak - SATPOS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <div class="min-h-screen py-12">
+        <div class="max-w-2xl mx-auto px-4">
+            <div class="bg-white rounded-2xl shadow-xl p-8">
+                <h1 class="text-3xl font-bold text-gray-900 mb-8 text-center">Test Form Kontak SATPOS</h1>
+                
+                <form id="contact-form" class="space-y-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Nama Lengkap</label>
+                        <input type="text" name="name" required 
+                               class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" 
+                               placeholder="Masukkan nama lengkap Anda">
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                        <input type="email" name="email" required 
+                               class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" 
+                               placeholder="nama@email.com">
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Nomor WhatsApp</label>
+                        <input type="tel" name="whatsapp" required 
+                               class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" 
+                               placeholder="08xxxxxxxxxx atau 628xxxxxxxxxx">
+                        <p class="text-xs text-gray-500 mt-1">Format: 08xxxxxxxxxx atau 628xxxxxxxxxx</p>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Subjek</label>
+                        <select name="subject" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            <option value="">Pilih subjek pesan</option>
+                            <option value="Pertanyaan Umum">Pertanyaan Umum</option>
+                            <option value="Technical Support">Technical Support</option>
+                            <option value="Bug Report">Bug Report</option>
+                            <option value="Feature Request">Feature Request</option>
+                            <option value="Kerjasama Bisnis">Kerjasama Bisnis</option>
+                            <option value="Lainnya">Lainnya</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Pesan</label>
+                        <textarea name="message" rows="5" required 
+                                  class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" 
+                                  placeholder="Tulis pesan Anda di sini..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition duration-300 font-semibold">
+                        <i class="fas fa-paper-plane mr-2"></i>Kirim Pesan
+                    </button>
+                </form>
+                
+                <div id="status" class="mt-4 text-center"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const data = {
+                name: formData.get('name'),
+                email: formData.get('email'),
+                whatsapp: formData.get('whatsapp'),
+                subject: formData.get('subject'),
+                message: formData.get('message')
+            };
+            
+            // Validate form
+            if (!data.name || !data.email || !data.whatsapp || !data.message) {
+                showStatus('Mohon lengkapi semua field yang wajib diisi', 'error');
+                return;
+            }
+            
+            // Format WhatsApp number
+            const formattedWhatsApp = formatWhatsAppNumber(data.whatsapp);
+            if (!formattedWhatsApp) {
+                showStatus('Format nomor WhatsApp tidak valid', 'error');
+                return;
+            }
+            
+            // Create WhatsApp message
+            const whatsappMessage = `*Pesan dari Website SATPOS*\n\n` +
+                                   `*Nama:* ${data.name}\n` +
+                                   `*Email:* ${data.email}\n` +
+                                   `*WhatsApp:* wa.me/${formattedWhatsApp}\n` +
+                                   `*Subjek:* ${data.subject || 'Tidak ada subjek'}\n\n` +
+                                   `*Pesan:*\n${data.message}\n\n` +
+                                   `_Dikirim dari website SATPOS_`;
+            
+            // Encode message for URL
+            const encodedMessage = encodeURIComponent(whatsappMessage);
+            const whatsappURL = `https://api.whatsapp.com/send/?phone=6288991568151&text=${encodedMessage}&type=phone_number&app_absent=0`;
+            
+            // Show success message
+            showStatus('Membuka WhatsApp dengan pesan siap kirim...', 'success');
+            
+            // Open WhatsApp
+            window.open(whatsappURL, '_blank');
+            
+            // Reset form after 2 seconds
+            setTimeout(() => {
+                this.reset();
+                showStatus('Form berhasil direset', 'info');
+            }, 2000);
+        });
+        
+        function formatWhatsAppNumber(phoneNumber) {
+            // Remove all non-digit characters
+            let cleanNumber = phoneNumber.replace(/\D/g, '');
+            
+            // Handle different Indonesian phone number formats
+            if (cleanNumber.startsWith('08')) {
+                // Convert 08xxxxxxxxx to 628xxxxxxxxx
+                cleanNumber = '62' + cleanNumber.substring(1);
+            } else if (cleanNumber.startsWith('8')) {
+                // Convert 8xxxxxxxxx to 628xxxxxxxxx
+                cleanNumber = '62' + cleanNumber;
+            } else if (cleanNumber.startsWith('628')) {
+                // Already in correct format
+                cleanNumber = cleanNumber;
+            } else if (cleanNumber.startsWith('62')) {
+                // Check if it's 62 followed by 8
+                if (cleanNumber.substring(2, 3) === '8') {
+                    cleanNumber = cleanNumber;
+                } else {
+                    return null; // Invalid format
+                }
+            } else {
+                return null; // Invalid format
+            }
+            
+            // Validate length (Indonesian mobile numbers should be 10-13 digits after country code)
+            if (cleanNumber.length < 12 || cleanNumber.length > 15) {
+                return null;
+            }
+            
+            return cleanNumber;
+        }
+        
+        function showStatus(message, type = 'info') {
+            const statusDiv = document.getElementById('status');
+            const colors = {
+                success: 'text-green-600',
+                error: 'text-red-600',
+                info: 'text-blue-600'
+            };
+            
+            statusDiv.className = `mt-4 text-center font-semibold ${colors[type] || colors.info}`;
+            statusDiv.textContent = message;
+            
+            // Clear message after 5 seconds
+            setTimeout(() => {
+                statusDiv.textContent = '';
+            }, 5000);
+        }
+    </script>
+</body>
+</html>

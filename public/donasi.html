@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donasi - SATPOS</title>
+    <meta name="description" content="Dukung pengembangan SATPOS dengan donasi Anda. Setiap kontribusi sangat berarti untuk kemajuan aplikasi ini.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="/" class="flex-shrink-0 flex items-center">
+                        <div class="h-10 w-10 bg-blue-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-cash-register text-white text-lg"></i>
+                        </div>
+                        <span class="ml-3 text-2xl font-bold text-gray-900">SATPOS</span>
+                    </a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="/" class="text-gray-700 hover:text-blue-600 transition duration-300">Beranda</a>
+                    <a href="/produk" class="text-gray-700 hover:text-blue-600 transition duration-300">Produk</a>
+                    <a href="/fitur" class="text-gray-700 hover:text-blue-600 transition duration-300">Fitur</a>
+                    <a href="/harga" class="text-gray-700 hover:text-blue-600 transition duration-300">Harga</a>
+                    <a href="/support" class="text-gray-700 hover:text-blue-600 transition duration-300">Support</a>
+                    <a href="/kontak" class="text-gray-700 hover:text-blue-600 transition duration-300">Kontak</a>
+                    <a href="/donasi" class="text-pink-600 font-semibold">Donasi</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-blue-600">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="/" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Beranda</a>
+                <a href="/produk" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Produk</a>
+                <a href="/fitur" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Fitur</a>
+                <a href="/harga" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Harga</a>
+                <a href="/support" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Support</a>
+                <a href="/kontak" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Kontak</a>
+                <a href="/donasi" class="block px-3 py-2 text-pink-600 font-semibold">Donasi</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-12 bg-gradient-to-br from-pink-50 to-red-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div data-aos="fade-up">
+                <div class="flex justify-center mb-6">
+                    <div class="w-20 h-20 bg-gradient-to-r from-pink-500 to-red-500 rounded-full flex items-center justify-center shadow-lg">
+                        <i class="fas fa-heart text-white text-3xl"></i>
+                    </div>
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                    Dukung <span class="text-pink-600">SATPOS</span>
+                </h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Bantu kami terus mengembangkan SATPOS menjadi aplikasi POS terbaik untuk bisnis Indonesia
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Donate Section -->
+    <section class="py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Mengapa Donasi?
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    SATPOS adalah aplikasi gratis yang dikembangkan dengan dedikasi tinggi. Donasi Anda membantu kami untuk terus berinovasi.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Development -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-code text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Pengembangan Fitur</h3>
+                    <p class="text-gray-600">
+                        Donasi membantu kami mengembangkan fitur-fitur baru yang lebih canggih dan sesuai kebutuhan bisnis modern.
+                    </p>
+                </div>
+
+                <!-- Server -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-server text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Infrastruktur</h3>
+                    <p class="text-gray-600">
+                        Biaya server, hosting, dan infrastruktur teknologi untuk menjaga aplikasi tetap stabil dan cepat.
+                    </p>
+                </div>
+
+                <!-- Support -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-headset text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Support 24/7</h3>
+                    <p class="text-gray-600">
+                        Tim support yang responsif untuk membantu pengguna SATPOS kapan saja dibutuhkan.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Methods -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Cara Berdonasi
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Pilih metode donasi yang paling mudah untuk Anda
+                </p>
+            </div>
+
+            <div class="space-y-8">
+                <!-- DANA -->
+                <div class="bg-gradient-to-r from-blue-50 to-blue-100 rounded-2xl p-8" data-aos="fade-right">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center">
+                            <div class="w-16 h-16 bg-blue-600 rounded-2xl flex items-center justify-center mr-6">
+                                <i class="fas fa-mobile-alt text-white text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-2">DANA</h3>
+                                <p class="text-gray-600 mb-4">Transfer melalui aplikasi DANA</p>
+                                <div class="bg-white rounded-lg px-4 py-2 inline-block">
+                                    <span class="font-mono text-lg font-bold text-gray-900" id="dana-number">085733818901</span>
+                                </div>
+                            </div>
+                        </div>
+                        <button onclick="copyToClipboard('085733818901', 'DANA')" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition duration-300 font-semibold">
+                            <i class="fas fa-copy mr-2"></i>Salin
+                        </button>
+                    </div>
+                </div>
+
+                <!-- GoPay -->
+                <div class="bg-gradient-to-r from-green-50 to-green-100 rounded-2xl p-8" data-aos="fade-left">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center">
+                            <div class="w-16 h-16 bg-green-600 rounded-2xl flex items-center justify-center mr-6">
+                                <i class="fas fa-motorcycle text-white text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-2">GoPay</h3>
+                                <p class="text-gray-600 mb-4">Transfer melalui aplikasi Gojek</p>
+                                <div class="bg-white rounded-lg px-4 py-2 inline-block">
+                                    <span class="font-mono text-lg font-bold text-gray-900" id="gopay-number">085733818901</span>
+                                </div>
+                            </div>
+                        </div>
+                        <button onclick="copyToClipboard('085733818901', 'GoPay')" class="bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700 transition duration-300 font-semibold">
+                            <i class="fas fa-copy mr-2"></i>Salin
+                        </button>
+                    </div>
+                </div>
+
+                <!-- OVO -->
+                <div class="bg-gradient-to-r from-purple-50 to-purple-100 rounded-2xl p-8" data-aos="fade-right">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center">
+                            <div class="w-16 h-16 bg-purple-600 rounded-2xl flex items-center justify-center mr-6">
+                                <i class="fas fa-wallet text-white text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-2">OVO</h3>
+                                <p class="text-gray-600 mb-4">Transfer melalui aplikasi OVO</p>
+                                <div class="bg-white rounded-lg px-4 py-2 inline-block">
+                                    <span class="font-mono text-lg font-bold text-gray-900" id="ovo-number">085733818901</span>
+                                </div>
+                            </div>
+                        </div>
+                        <button onclick="copyToClipboard('085733818901', 'OVO')" class="bg-purple-600 text-white px-6 py-3 rounded-lg hover:bg-purple-700 transition duration-300 font-semibold">
+                            <i class="fas fa-copy mr-2"></i>Salin
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Bank Transfer -->
+                <div class="bg-gradient-to-r from-indigo-50 to-indigo-100 rounded-2xl p-8" data-aos="fade-left">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center">
+                            <div class="w-16 h-16 bg-indigo-600 rounded-2xl flex items-center justify-center mr-6">
+                                <i class="fas fa-university text-white text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-2">Transfer Bank</h3>
+                                <p class="text-gray-600 mb-4">BCA - a.n. Bayu Satrio</p>
+                                <div class="bg-white rounded-lg px-4 py-2 inline-block">
+                                    <span class="font-mono text-lg font-bold text-gray-900" id="bank-number">1234567890</span>
+                                </div>
+                            </div>
+                        </div>
+                        <button onclick="copyToClipboard('1234567890', 'BCA')" class="bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700 transition duration-300 font-semibold">
+                            <i class="fas fa-copy mr-2"></i>Salin
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Amounts -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Nominal Donasi
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Setiap nominal donasi sangat berarti bagi kami
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- 10K -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 text-center hover:shadow-xl transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-2xl font-bold text-pink-600 mb-2">Rp 10.000</div>
+                    <p class="text-gray-600 text-sm">Secangkir kopi untuk developer</p>
+                </div>
+
+                <!-- 25K -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 text-center hover:shadow-xl transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-2xl font-bold text-pink-600 mb-2">Rp 25.000</div>
+                    <p class="text-gray-600 text-sm">Makan siang untuk tim</p>
+                </div>
+
+                <!-- 50K -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 text-center hover:shadow-xl transition duration-300 border-2 border-pink-200" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-2xl font-bold text-pink-600 mb-2">Rp 50.000</div>
+                    <p class="text-gray-600 text-sm">Populer</p>
+                    <div class="mt-2">
+                        <span class="bg-pink-100 text-pink-600 px-2 py-1 rounded-full text-xs font-semibold">Recommended</span>
+                    </div>
+                </div>
+
+                <!-- 100K -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 text-center hover:shadow-xl transition duration-300" data-aos="fade-up" data-aos-delay="400">
+                    <div class="text-2xl font-bold text-pink-600 mb-2">Rp 100.000</div>
+                    <p class="text-gray-600 text-sm">Biaya server bulanan</p>
+                </div>
+            </div>
+
+            <div class="text-center mt-8" data-aos="fade-up" data-aos-delay="500">
+                <p class="text-gray-600 mb-4">Atau donasi dengan nominal lain sesuai kemampuan Anda</p>
+                <div class="bg-white rounded-lg p-4 inline-block shadow-lg">
+                    <span class="text-gray-700 font-medium">Nominal bebas: </span>
+                    <span class="font-bold text-gray-900">Rp ___________</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Thank You Section -->
+    <section class="py-20 bg-gradient-to-r from-pink-600 to-red-600 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div data-aos="fade-up">
+                <div class="flex justify-center mb-6">
+                    <div class="w-20 h-20 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center">
+                        <i class="fas fa-heart text-4xl"></i>
+                    </div>
+                </div>
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                    Terima Kasih!
+                </h2>
+                <p class="text-xl text-pink-100 mb-8 max-w-2xl mx-auto">
+                    Setiap donasi yang Anda berikan sangat berarti bagi pengembangan SATPOS. Bersama-sama kita membangun aplikasi POS terbaik untuk Indonesia.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                    <a href="/kontak" class="bg-white text-pink-600 px-8 py-4 rounded-xl text-lg font-semibold hover:bg-gray-100 transition duration-300 shadow-lg">
+                        <i class="fas fa-envelope mr-2"></i>Hubungi Kami
+                    </a>
+                    <a href="https://www.facebook.com/bayu.satrio.897971" target="_blank" class="bg-blue-500 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-blue-600 transition duration-300 shadow-lg">
+                        <i class="fab fa-facebook mr-2"></i>Follow Facebook
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed top-4 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg transform translate-x-full transition-transform duration-300 z-50">
+        <div class="flex items-center">
+            <i class="fas fa-check-circle mr-2"></i>
+            <span id="toast-message">Nomor berhasil disalin!</span>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+
+        // Copy to clipboard function
+        function copyToClipboard(text, method) {
+            navigator.clipboard.writeText(text).then(function() {
+                showToast(`Nomor ${method} berhasil disalin!`);
+            }).catch(function(err) {
+                // Fallback for older browsers
+                const textArea = document.createElement('textarea');
+                textArea.value = text;
+                document.body.appendChild(textArea);
+                textArea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textArea);
+                showToast(`Nomor ${method} berhasil disalin!`);
+            });
+        }
+
+        // Show toast notification
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toast-message');
+            
+            toastMessage.textContent = message;
+            toast.classList.remove('translate-x-full');
+            
+            setTimeout(() => {
+                toast.classList.add('translate-x-full');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>

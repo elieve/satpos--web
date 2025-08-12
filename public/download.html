@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download - SATPOS</title>
+    <meta name="description" content="Download SATPOS Desktop dan Monitor gratis. Aplikasi Point of Sale terlengkap untuk bisnis Anda.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="/" class="flex-shrink-0 flex items-center">
+                        <div class="h-10 w-10 bg-blue-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-cash-register text-white text-lg"></i>
+                        </div>
+                        <span class="ml-3 text-2xl font-bold text-gray-900">SATPOS</span>
+                    </a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="/" class="text-gray-700 hover:text-blue-600 transition duration-300">Beranda</a>
+                    <a href="/produk" class="text-gray-700 hover:text-blue-600 transition duration-300">Produk</a>
+                    <a href="/fitur" class="text-gray-700 hover:text-blue-600 transition duration-300">Fitur</a>
+                    <a href="/harga" class="text-gray-700 hover:text-blue-600 transition duration-300">Harga</a>
+                    <a href="/support" class="text-gray-700 hover:text-blue-600 transition duration-300">Support</a>
+                    <a href="/kontak" class="text-gray-700 hover:text-blue-600 transition duration-300">Kontak</a>
+                    <a href="/download" class="text-blue-600 font-semibold">Download</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-blue-600">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="/" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Beranda</a>
+                <a href="/produk" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Produk</a>
+                <a href="/fitur" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Fitur</a>
+                <a href="/harga" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Harga</a>
+                <a href="/support" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Support</a>
+                <a href="/kontak" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Kontak</a>
+                <a href="/download" class="block px-3 py-2 text-blue-600 font-semibold">Download</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-12 bg-gradient-to-br from-blue-50 to-indigo-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div data-aos="fade-up">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                    Download <span class="text-blue-600">SATPOS</span>
+                </h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                    Dapatkan aplikasi SATPOS gratis dan mulai kelola bisnis Anda dengan lebih efisien
+                </p>
+                <div class="flex items-center justify-center space-x-4 text-sm text-gray-500">
+                    <div class="flex items-center">
+                        <i class="fas fa-shield-alt text-green-500 mr-2"></i>
+                        <span>100% Aman</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-download text-blue-500 mr-2"></i>
+                        <span>Gratis Selamanya</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-heart text-red-500 mr-2"></i>
+                        <span>No Ads</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Cards -->
+    <section class="py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- SATPOS Desktop -->
+                <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border-2 border-blue-100" data-aos="fade-right">
+                    <div class="bg-gradient-to-br from-blue-600 to-blue-700 p-8 text-white relative">
+                        <div class="absolute top-4 right-4">
+                            <span class="bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-semibold">
+                                v3.5.1
+                            </span>
+                        </div>
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center mr-4">
+                                <i class="fas fa-desktop text-3xl"></i>
+                            </div>
+                            <div>
+                                <h2 class="text-3xl font-bold">SATPOS Desktop</h2>
+                                <p class="text-blue-100">Aplikasi kasir untuk Windows</p>
+                            </div>
+                        </div>
+                        <p class="text-blue-100 mb-6">
+                            Aplikasi Point of Sale lengkap dengan fitur kasir modern, manajemen stok, dan laporan penjualan real-time.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 text-sm">
+                            <div class="bg-white/10 backdrop-blur-sm rounded-lg p-3">
+                                <i class="fas fa-hdd text-blue-200 mb-1"></i>
+                                <p class="font-semibold">Size: 50MB</p>
+                            </div>
+                            <div class="bg-white/10 backdrop-blur-sm rounded-lg p-3">
+                                <i class="fab fa-windows text-blue-200 mb-1"></i>
+                                <p class="font-semibold">Windows 10/11</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="p-8">
+                        <div class="mb-8">
+                            <h3 class="text-xl font-bold text-gray-900 mb-4">Yang Anda Dapatkan:</h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Interface kasir yang user-friendly</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Manajemen produk dan stok</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Laporan penjualan lengkap</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Support printer thermal</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Backup & restore data</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <button id="download-desktop" class="w-full bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white py-4 px-6 rounded-xl text-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg">
+                                <i class="fas fa-download mr-2"></i>Download SATPOS Desktop
+                            </button>
+                            <p class="text-center text-sm text-gray-500">
+                                File: SATPOS-Desktop-v3.5.1.exe | Gratis untuk selamanya
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SATPOS Monitor -->
+                <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border-2 border-green-100" data-aos="fade-left">
+                    <div class="bg-gradient-to-br from-green-600 to-green-700 p-8 text-white relative">
+                        <div class="absolute top-4 right-4">
+                            <span class="bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-semibold">
+                                v3.5.1
+                            </span>
+                        </div>
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center mr-4">
+                                <i class="fas fa-mobile-alt text-3xl"></i>
+                            </div>
+                            <div>
+                                <h2 class="text-3xl font-bold">SATPOS Monitor</h2>
+                                <p class="text-green-100">Aplikasi monitoring untuk Android</p>
+                            </div>
+                        </div>
+                        <p class="text-green-100 mb-6">
+                            Aplikasi companion untuk memantau bisnis Anda dari mana saja dengan notifikasi real-time dan dashboard analytics.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 text-sm">
+                            <div class="bg-white/10 backdrop-blur-sm rounded-lg p-3">
+                                <i class="fas fa-hdd text-green-200 mb-1"></i>
+                                <p class="font-semibold">Size: 15MB</p>
+                            </div>
+                            <div class="bg-white/10 backdrop-blur-sm rounded-lg p-3">
+                                <i class="fab fa-android text-green-200 mb-1"></i>
+                                <p class="font-semibold">Android 7.0+</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="p-8">
+                        <div class="mb-8">
+                            <h3 class="text-xl font-bold text-gray-900 mb-4">Yang Anda Dapatkan:</h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Monitor penjualan real-time</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Push notifications</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Dashboard analytics</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Remote access</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Export laporan</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <button id="download-monitor" class="w-full bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white py-4 px-6 rounded-xl text-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg">
+                                <i class="fas fa-download mr-2"></i>Download SATPOS Monitor
+                            </button>
+                            <p class="text-center text-sm text-gray-500">
+                                File: SATPOS-Monitor-v3.5.1.apk | Gratis untuk selamanya
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Installation Guide -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Panduan Instalasi
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Ikuti langkah mudah untuk menginstall SATPOS
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Desktop Installation -->
+                <div data-aos="fade-right">
+                    <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl p-8">
+                        <div class="flex items-center mb-6">
+                            <div class="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-desktop text-white"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900">SATPOS Desktop</h3>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center mr-4 mt-1 text-sm font-bold">1</div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Download File</h4>
+                                    <p class="text-gray-600 text-sm">Klik tombol download untuk mendapatkan file SATPOS-Desktop-v3.5.1.exe</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center mr-4 mt-1 text-sm font-bold">2</div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Jalankan Installer</h4>
+                                    <p class="text-gray-600 text-sm">Klik kanan file dan pilih "Run as administrator"</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center mr-4 mt-1 text-sm font-bold">3</div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Ikuti Wizard</h4>
+                                    <p class="text-gray-600 text-sm">Ikuti petunjuk instalasi hingga selesai</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center mr-4 mt-1 text-sm font-bold">4</div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Mulai Menggunakan</h4>
+                                    <p class="text-gray-600 text-sm">Buka aplikasi dan mulai setup bisnis Anda</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Monitor Installation -->
+                <div data-aos="fade-left">
+                    <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-8">
+                        <div class="flex items-center mb-6">
+                            <div class="w-12 h-12 bg-green-600 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-mobile-alt text-white"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900">SATPOS Monitor</h3>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-green-600 text-white rounded-full flex items-center justify-center mr-4 mt-1 text-sm font-bold">1</div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Download APK</h4>
+                                    <p class="text-gray-600 text-sm">Download file SATPOS-Monitor-v3.5.1.apk ke smartphone Anda</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-green-600 text-white rounded-full flex items-center justify-center mr-4 mt-1 text-sm font-bold">2</div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Izinkan Unknown Sources</h4>
+                                    <p class="text-gray-600 text-sm">Aktifkan "Install from unknown sources" di Settings</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-green-600 text-white rounded-full flex items-center justify-center mr-4 mt-1 text-sm font-bold">3</div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Install APK</h4>
+                                    <p class="text-gray-600 text-sm">Tap file APK dan ikuti proses instalasi</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-green-600 text-white rounded-full flex items-center justify-center mr-4 mt-1 text-sm font-bold">4</div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Koneksi ke Desktop</h4>
+                                    <p class="text-gray-600 text-sm">Hubungkan dengan SATPOS Desktop untuk sinkronisasi</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- System Requirements -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Spesifikasi Sistem
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Pastikan perangkat Anda memenuhi persyaratan minimum
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Desktop Requirements -->
+                <div class="bg-white rounded-2xl shadow-lg p-8" data-aos="fade-right">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                            <i class="fas fa-desktop text-blue-600 text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">SATPOS Desktop</h3>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center py-2 border-b border-gray-100">
+                            <span class="font-medium text-gray-700">Operating System</span>
+                            <span class="text-gray-900">Windows 10/11 (64-bit)</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-gray-100">
+                            <span class="font-medium text-gray-700">RAM</span>
+                            <span class="text-gray-900">4GB minimum, 8GB recommended</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-gray-100">
+                            <span class="font-medium text-gray-700">Storage</span>
+                            <span class="text-gray-900">500MB free space</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-gray-100">
+                            <span class="font-medium text-gray-700">Framework</span>
+                            <span class="text-gray-900">.NET Framework 4.8+</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2">
+                            <span class="font-medium text-gray-700">Additional</span>
+                            <span class="text-gray-900">Printer support (optional)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Monitor Requirements -->
+                <div class="bg-white rounded-2xl shadow-lg p-8" data-aos="fade-left">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mr-4">
+                            <i class="fas fa-mobile-alt text-green-600 text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">SATPOS Monitor</h3>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center py-2 border-b border-gray-100">
+                            <span class="font-medium text-gray-700">Operating System</span>
+                            <span class="text-gray-900">Android 7.0+ (API 24)</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-gray-100">
+                            <span class="font-medium text-gray-700">RAM</span>
+                            <span class="text-gray-900">2GB minimum</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-gray-100">
+                            <span class="font-medium text-gray-700">Storage</span>
+                            <span class="text-gray-900">100MB free space</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-gray-100">
+                            <span class="font-medium text-gray-700">Internet</span>
+                            <span class="text-gray-900">Required for sync</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2">
+                            <span class="font-medium text-gray-700">Permissions</span>
+                            <span class="text-gray-900">Storage, Network</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section class="py-20 bg-gradient-to-r from-blue-600 to-purple-600 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                    Butuh Bantuan?
+                </h2>
+                <p class="text-xl text-blue-100 mb-8">
+                    Tim support kami siap membantu Anda dalam proses instalasi dan penggunaan SATPOS
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                    <a href="/kontak" class="bg-white text-blue-600 px-8 py-4 rounded-xl text-lg font-semibold hover:bg-gray-100 transition duration-300 shadow-lg">
+                        <i class="fas fa-headset mr-2"></i>Hubungi Support
+                    </a>
+                    <a href="https://wa.me/6288991568151" target="_blank" class="bg-green-500 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-green-600 transition duration-300 shadow-lg">
+                        <i class="fab fa-whatsapp mr-2"></i>WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Modal -->
+    <div id="download-modal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+        <div class="bg-white rounded-2xl p-8 max-w-md mx-4">
+            <div class="text-center">
+                <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-download text-green-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">Download Dimulai</h3>
+                <p class="text-gray-600 mb-6">File sedang didownload. Jika download tidak dimulai otomatis, klik link di bawah.</p>
+                <div class="space-y-3">
+                    <a id="direct-download-link" href="#" class="block bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition duration-300">
+                        <i class="fas fa-download mr-2"></i>Download Manual
+                    </a>
+                    <button onclick="closeModal()" class="block w-full text-gray-500 hover:text-gray-700 transition duration-300">
+                        Tutup
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+
+        // Download handlers
+        document.getElementById('download-desktop').addEventListener('click', function() {
+            startDownload('src/exe/SATPOS-Desktop-v3.5.1.exe', 'SATPOS Desktop');
+        });
+
+        document.getElementById('download-monitor').addEventListener('click', function() {
+            startDownload('src/apk/SATPOS-Monitor-v3.5.1.apk', 'SATPOS Monitor');
+        });
+
+        function startDownload(filePath, appName) {
+            // Show modal
+            document.getElementById('download-modal').classList.remove('hidden');
+            document.getElementById('download-modal').classList.add('flex');
+            
+            // Set direct download link
+            document.getElementById('direct-download-link').href = filePath;
+            
+            // Start automatic download
+            const link = document.createElement('a');
+            link.href = filePath;
+            link.download = filePath.split('/').pop();
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+
+        function closeModal() {
+            document.getElementById('download-modal').classList.add('hidden');
+            document.getElementById('download-modal').classList.remove('flex');
+        }

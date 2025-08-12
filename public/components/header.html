@@ -1,0 +1,74 @@
+<!-- Header untuk semua halaman SATPOS -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><!-- TITLE_PLACEHOLDER --> - SATPOS</title>
+    <meta name="description" content="<!-- DESCRIPTION_PLACEHOLDER -->">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="/" class="flex-shrink-0 flex items-center">
+                        <div class="h-10 w-10 bg-blue-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-cash-register text-white text-lg"></i>
+                        </div>
+                        <span class="ml-3 text-2xl font-bold text-gray-900">SATPOS</span>
+                    </a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="/" id="nav-home" class="nav-link text-gray-700 hover:text-blue-600 transition duration-300">Beranda</a>
+                    <a href="/produk" id="nav-produk" class="nav-link text-gray-700 hover:text-blue-600 transition duration-300">Produk</a>
+                    <a href="/fitur" id="nav-fitur" class="nav-link text-gray-700 hover:text-blue-600 transition duration-300">Fitur</a>
+                    <a href="/harga" id="nav-harga" class="nav-link text-gray-700 hover:text-blue-600 transition duration-300">Harga</a>
+                    <a href="/support" id="nav-support" class="nav-link text-gray-700 hover:text-blue-600 transition duration-300">Support</a>
+                    <a href="/kontak" id="nav-kontak" class="nav-link text-gray-700 hover:text-blue-600 transition duration-300">Kontak</a>
+                    <a href="/donasi" id="nav-donasi" class="nav-link text-gray-700 hover:text-blue-600 transition duration-300">Donasi</a>
+                    <a href="/download" id="nav-download" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition duration-300">
+                        <i class="fas fa-download mr-2"></i>Download
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-blue-600">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="/" id="mobile-nav-home" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:text-blue-600">Beranda</a>
+                <a href="/produk" id="mobile-nav-produk" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:text-blue-600">Produk</a>
+                <a href="/fitur" id="mobile-nav-fitur" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:text-blue-600">Fitur</a>
+                <a href="/harga" id="mobile-nav-harga" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:text-blue-600">Harga</a>
+                <a href="/support" id="mobile-nav-support" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:text-blue-600">Support</a>
+                <a href="/kontak" id="mobile-nav-kontak" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:text-blue-600">Kontak</a>
+                <a href="/donasi" id="mobile-nav-donasi" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:text-blue-600">Donasi</a>
+                <a href="/download" id="mobile-nav-download" class="block px-3 py-2 bg-blue-600 text-white rounded-lg mx-3 text-center">
+                    <i class="fas fa-download mr-2"></i>Download
+                </a>
+            </div>
+        </div>
+    </nav>
